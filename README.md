@@ -1,0 +1,2 @@
+# RITHIK-WHATSAPP-BUG-BOT
+RITHIK WhatsApp Bug Reporting Bot
